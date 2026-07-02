@@ -17,6 +17,9 @@ h1 {
 h4 > a {
     color: #a5a094;
 }
+h4 > a:hover, h4 > a:focus {
+    color: #9d2932;
+}
 #studies {
     
     width: fit-content;

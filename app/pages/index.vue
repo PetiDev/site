@@ -1,7 +1,6 @@
 <template>
   <div id="app">
     <NuxtRouteAnnouncer />
-    <AppHeader id="header"/>
     <main>
       <div id="me">
         <Name />
@@ -27,7 +26,7 @@
 }
 
 a>*:hover, a:focus>* {
-  color: #9d2932;
+  color: #b3303b;
 }
 
 body{
@@ -42,11 +41,10 @@ body{
   display: grid;
   min-height: 100vh;
   width: 100%;
-  padding: 0 2rem;
+  padding: 5% 5% 0 5%;
   gap: 10%;
-  grid-template-rows: min-content 1fr min-content;
+  grid-template-rows: 1fr min-content;
   grid-template-areas:
-    "header"
     "main"
     "footer";
 }
@@ -82,19 +80,14 @@ main {
   
 }
 
-
-#header {
-  background-color: #4c713e;
-
-  grid-area: header;
-  width: 100%;
-  height: 100%;
-}
 #footer {
   background-color: #4c713e;
   grid-area: footer;
   width: 100%;
   height: 100%;
+  padding: 1rem;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
 }
 
 </style>
