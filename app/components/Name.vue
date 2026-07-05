@@ -5,7 +5,12 @@
 <style scoped>
 h1 {
     width: fit-content;
-    font-size: 5rem;
+    font-size: 3.5rem;
+}
+@media (min-width: 550px) {
+    h1 {
+        font-size: 5rem;
+    }
 }
 </style>
 

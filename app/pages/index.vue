@@ -16,27 +16,33 @@
 </template>
 
 <style>
-  * {
-    box-sizing: border-box;
-    margin: 0;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
   padding: 0;
   font-family: Tahoma;
 
   color: #f1ead7;
 }
 
-a>*:hover, a:focus>* {
+a>*:hover,
+a:focus>* {
   color: #b3303b;
 }
 
-body{
+body {
   background-color: #f1ead7;
-  
+
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #1b1b1b;
+  }
 }
 </style>
 
 <style scoped>
-
 #app {
   display: grid;
   min-height: 100vh;
@@ -48,6 +54,7 @@ body{
     "main"
     "footer";
 }
+
 main {
   background-color: #4c713e;
   grid-area: main;
@@ -57,27 +64,37 @@ main {
   height: 100%;
   border-radius: 20px;
   display: grid;
-  grid-template-columns: 1.3fr .7fr;
+  grid-template-columns: 1fr;
   grid-template-areas:
-    "me badge";
+    "me" "badge";
 }
+
 #me {
   grid-area: me;
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  padding: 1rem;
   position: relative;
 }
+
 #me::after {
   content: "";
   display: block;
   position: absolute;
-  top: 0;
-  left: 100%;
-  width: 1px;
-  height: 100%;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  height: 1px;
   background-color: #f1ead7;
-  
+
+}
+
+#badge {
+  grid-area: badge;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
 }
 
 #footer {
@@ -90,4 +107,17 @@ main {
   border-top-right-radius: 20px;
 }
 
+@media (min-width: 550px) {
+  main {
+    grid-template-areas: "me badge";
+    grid-template-columns: 1.3fr .7fr;
+  }
+
+  #me::after {
+    top: 0;
+    left: 100%;
+    width: 1px;
+    height: 100%;
+  }
+}
 </style>
