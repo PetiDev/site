@@ -111,7 +111,8 @@ main {
 
 #bird {
   aspect-ratio: 19/9;
-  width: 20rem;
+  max-width: 20rem;
+  width: 100%;
   place-self: center;
   position: relative;
 }
