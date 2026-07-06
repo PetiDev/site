@@ -6,6 +6,8 @@
         <Name />
         <Studies />
         <Pins />
+        <NuxtImg id="bird" src="/img/Sitebird.svg" />
+
       </div>
       <div id="badge">
         Hi
@@ -66,7 +68,7 @@ main {
   display: grid;
   grid-template-columns: 1fr;
   grid-template-areas:
-    "me" "badge";
+    "me" "bird" "badge";
 }
 
 #me {
@@ -107,9 +109,16 @@ main {
   border-top-right-radius: 20px;
 }
 
+#bird {
+  aspect-ratio: 19/9;
+  width: 20rem;
+  place-self: center;
+  position: relative;
+}
+
 @media (min-width: 550px) {
   main {
-    grid-template-areas: "me badge";
+    grid-template-areas: "me badge" "bird badge";
     grid-template-columns: 1.3fr .7fr;
   }
 
