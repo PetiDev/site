@@ -31,7 +31,6 @@ const nameAnimation = [
     {value: "Peter Horv", delay: 150},
     {value: "Peter Horva", delay: 150},
     {value: "Peter Horvat", delay: 150},
-    {value: "Peter Horvath|", delay: 400},
     {value: "Peter Horvath", delay: -1},
 ]
 
